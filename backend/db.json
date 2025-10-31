@@ -38,6 +38,14 @@
           "createdAt": "2025-10-31T14:24:08.240Z"
         }
       ]
+    },
+    {
+      "id": "dfe1a1e9-2867-451d-81ca-8c1bde0fea50",
+      "email": "tinah@gmail.com",
+      "passwordHash": "48b962981fe4444862f071a6803e120b6974c504900afeebd2f419b3b2a52ae2a5b04402284457752c6ebe335816b7b4c90de08e765dd9137dac0df6cae250a2",
+      "salt": "7e1acaa190f0849ac4f0c13b039ff499",
+      "balance": 0,
+      "transactions": []
     }
   ]
 }
