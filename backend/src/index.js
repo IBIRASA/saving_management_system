@@ -8,7 +8,11 @@ import { requireAuth } from "./middleware.js";
 
 dotenv.config();
 const app = express();
-app.use(cors());
+app.use((req, res, next) => {
+  console.log(`[REQ] ${new Date().toISOString()} ${req.method} ${req.originalUrl} - Host:${req.headers.host}`);
+  next();
+});
+app.use(cors()); // allow all origins for now
 app.use(express.json());
 // simple health check
 app.get("/ping", (req, res) => res.json({ ok: true, time: new Date().toISOString() }));
