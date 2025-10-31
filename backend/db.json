@@ -46,6 +46,27 @@
       "salt": "7e1acaa190f0849ac4f0c13b039ff499",
       "balance": 0,
       "transactions": []
+    },
+    {
+      "id": "987757e8-5d6b-497c-a138-7d3373bd6652",
+      "email": "hello@gmail.com",
+      "passwordHash": "12581335f722996befbf0fb0277d68934611cbcfc156e856b8c9244160b8ba42ff15fd78692231881a6ed894a50f67933259d8c43e09163372d896830b068653",
+      "salt": "6c58e5416fa3d26743c6e45988d9b261",
+      "balance": 19990,
+      "transactions": [
+        {
+          "id": "59dfd05e-7333-4f47-acba-a5d3998385f1",
+          "type": "deposit",
+          "amount": 20000,
+          "createdAt": "2025-10-31T18:13:33.838Z"
+        },
+        {
+          "id": "7c4f79cb-eaa4-4ed3-a2ba-ad0c5d1f3a6e",
+          "type": "withdraw",
+          "amount": 10,
+          "createdAt": "2025-10-31T18:13:38.839Z"
+        }
+      ]
     }
   ]
 }

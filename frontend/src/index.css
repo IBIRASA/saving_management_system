@@ -1,11 +1,11 @@
-/* Modern reset + theme */
+
 :root{
-  --bg-1: #0f1724;       /* deep navy */
-  --bg-2: #081126;       /* darker gradient */
+  --bg-1: #0f1724;       
+  --bg-2: #081126;      
   --card: #0f1728;
   --muted: #9aa4b2;
-  --accent: #3b82f6;     /* blue-500 */
-  --accent-2: #06b6d4;   /* teal-400 */
+  --accent: #3b82f6;    
+  --accent-2: #06b6d4;  
   --success: #10b981;
   --danger: #ef4444;
   --glass: rgba(255,255,255,0.04);
@@ -62,7 +62,6 @@ header .brand{
   font-weight:700;
   color:white;
 }
-
 /* nav */
 nav a{
   color:var(--muted);
@@ -82,9 +81,7 @@ nav a:hover{ color:var(--accent); transform:translateY(-2px); }
 
 /* main / layout */
 main{
-
   gap:20px;
-
 }
 
 /* cards */
@@ -95,8 +92,6 @@ main{
   box-shadow: 0 6px 18px rgba(2,6,23,0.6);
   border: 1px solid rgba(255,255,255,0.03);
 }
-
-/* larger form / card helpers for desktop */
 .card.wide {
   width: 100%;
   max-width: 900px;
@@ -110,7 +105,6 @@ main{
   padding: 32px;
 }
 .card .card-title { font-size: 1.25rem; letter-spacing: -0.2px; }
-
 /* forms */
 form{ display:flex; flex-direction:column; gap:12px; }
 label{ font-size:0.85rem; color:var(--muted); }
@@ -129,7 +123,6 @@ input:focus, textarea:focus, select:focus{
   border-color: rgba(59,130,246,0.9);
   transform: translateY(-1px);
 }
-
 /* buttons */
 .btn{
   display:inline-flex;
@@ -153,13 +146,11 @@ input:focus, textarea:focus, select:focus{
   font-weight:600;
 }
 .btn.full{ width:100%; justify-content:center; }
-
 /* utilities */
 .row{ display:flex; gap:12px; align-items:center; }
 .col{ display:flex; flex-direction:column; gap:8px; }
 .small{ font-size:0.85rem; color:var(--muted); }
 .hint{ color:var(--muted); font-size:0.85rem; }
-
 /* balance display */
 .balance{
   display:flex;
@@ -172,7 +163,6 @@ input:focus, textarea:focus, select:focus{
   font-weight:800;
   color: #e6f0ff;
 }
-
 /* transactions */
 .transactions{
   display:grid;
@@ -190,7 +180,6 @@ input:focus, textarea:focus, select:focus{
 .tx .meta{ color:var(--muted); font-size:0.85rem; }
 .tx.deposit{ border-left:4px solid rgba(16,185,129,0.14); }
 .tx.withdraw{ border-left:4px solid rgba(239,68,68,0.14); }
-
 /* responsive grid adjustments */
 @media (min-width:860px){
   main{ grid-template-columns: 360px 1fr; align-items:start; }

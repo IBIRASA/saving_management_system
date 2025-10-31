@@ -4,7 +4,6 @@ import { v4 as uuidv4 } from "uuid";
 export function genSalt() {
   return crypto.randomBytes(16).toString("hex");
 }
-
 // salted SHA-512
 export function hashPassword(password, salt) {
   const h = crypto.createHash("sha512");
@@ -26,8 +25,6 @@ export function verifyPassword(password, salt, hash) {
 export function genId() {
   return uuidv4();
 }
-
-// simplified DTO: only public fields
 export function toUserDTO(user) {
   return {
     id: user.id,

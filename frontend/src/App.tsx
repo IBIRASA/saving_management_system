@@ -3,7 +3,6 @@ import { useAuth } from "./contexts/AuthContext";
 import '../src/App.css'
 export default function App() {
   const { user, logout } = useAuth();
-
   return (
     <div style={{ padding: 20, fontFamily: "system-ui, sans-serif", maxWidth: 900, margin: "0 auto" }}>
       <header style={{ display: "flex", alignItems: "center", justifyContent: "space-between", marginBottom: 24 }}>
@@ -23,7 +22,7 @@ export default function App() {
           {user ? (
             <>
               <span style={{ marginRight: 12 }}>{user.email} ({user.deviceVerified ? "Verified" : "Unverified"})</span>
-              <button onClick={logout}>Logout</button>
+              <button className="logout-btn" onClick={logout}>Logout</button>
             </>
           ) : (
             <span>Not signed in</span>

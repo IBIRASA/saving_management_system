@@ -40,7 +40,7 @@ export default function Register() {
         <form onSubmit={submit} className="form-grid">
           <div className="col full">
             <label>Email</label>
-            <input value={email} onChange={(e) => setEmail(e.target.value)} type="email" placeholder="you@example.com" required />
+            <input value={email} onChange={(e) => setEmail(e.target.value)} type="email" placeholder="your email" required />
           </div>
 
           <div className="col">

@@ -7,26 +7,17 @@ import { createPassword, verifyPassword, genId, toUserDTO } from "./utils.js";
 import { requireAuth } from "./middleware.js";
 
 dotenv.config();
-
 const app = express();
 app.use(cors());
 app.use(express.json());
-
 // simple health check
 app.get("/ping", (req, res) => res.json({ ok: true, time: new Date().toISOString() }));
-
 const PORT = process.env.PORT || 4000;
-
 // Helper: create token (only userId)
 function createToken(userId) {
   const payload = { userId };
   return jwt.sign(payload, process.env.JWT_SECRET, { expiresIn: process.env.JWT_EXPIRES_IN || "1h" });
 }
-
-/*
-  Auth routes (simplified: no device tracking/verification)
-*/
-
 // Register: require email & password
 app.post("/auth/register", (req, res) => {
   const { email, password } = req.body;
@@ -51,7 +42,6 @@ app.post("/auth/register", (req, res) => {
   const token = createToken(user.id);
   return res.json({ token, user: toUserDTO(user) });
 });
-
 // Login
 app.post("/auth/login", (req, res) => {
   const { email, password } = req.body;
@@ -82,16 +72,10 @@ app.get("/auth/me", (req, res) => {
     return res.status(401).json({ message: "Invalid token" });
   }
 });
-
-/*
-  Savings endpoints (requireAuth ensures a valid user token)
-*/
-
 app.get("/savings/balance", requireAuth, (req, res) => {
   const user = req.userRecord;
   res.json({ balance: user.balance || 0 });
 });
-
 app.get("/savings/transactions", requireAuth, (req, res) => {
   const user = req.userRecord;
   res.json({ transactions: user.transactions || [] });
@@ -111,7 +95,6 @@ app.post("/savings/deposit", requireAuth, (req, res) => {
   saveDB(db);
   res.json({ message: "Deposited", balance: user.balance, transaction: tx });
 });
-
 app.post("/savings/withdraw", requireAuth, (req, res) => {
   const amt = Number(req.body.amount);
   if (!amt || amt <= 0) return res.status(400).json({ message: "Invalid amount" });
@@ -128,7 +111,6 @@ app.post("/savings/withdraw", requireAuth, (req, res) => {
   saveDB(db);
   res.json({ message: "Withdrawn", balance: user.balance, transaction: tx });
 });
-
 app.listen(PORT, () => {
   console.log(`Backend running on http://localhost:${PORT}`);
 });

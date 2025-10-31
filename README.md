@@ -35,7 +35,7 @@ This README explains how to set up, run and debug the project on Windows.
    ```
 ### Start the backend server
   ```
- node server.js
+ npm run dev
    ```
 ## Frontend — setup & run (Windows)
 ### Navigate to the frontend directory

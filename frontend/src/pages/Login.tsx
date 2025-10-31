@@ -27,7 +27,6 @@ export default function Login() {
       setLoading(false);
     }
   }
-
   return (
     <div className="app-container" style={{ display: "flex", justifyContent: "center" }}>
       <div className="card wide">
