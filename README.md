@@ -6,7 +6,6 @@ This README explains how to set up, run and debug the project on Windows.
 ## Project overview
 - Frontend: Vite + React + TypeScript — user registration, login, deposit, withdraw, dashboard.
 - Backend: Node + Express — simple JSON file persistence, JWT auth, deposit/withdraw endpoints.
-- Purpose: local development / learning project. Not production hardened.
 
 ## Repository structure
 - frontend/ — React app
@@ -23,19 +22,40 @@ This README explains how to set up, run and debug the project on Windows.
 ## Prerequisites
 - Node.js (v16+ recommended)
 - npm
-- Windows PowerShell 
+- Windows 
 
 ## Backend — setup & run (Windows)
-
-
+### Navigate to backend directory 
+  ```
+  cd backend
+   ```
+### Install dependecies
+  ```
+ npm install
+   ```
+### Start the backend server
+  ```
+ node server.js
+   ```
 ## Frontend — setup & run (Windows)
+### Navigate to the frontend directory
+  ```
+cd frontend
+   ```
+### Install frontend dependencies
+ ```
+npm install
+   ```
+### Run the React app
+ ```
+npm run dev
+   ```
 ##  Figma link 
 https://www.figma.com/design/jGFiyQJq8gzUTUWDn02br1/saving-management-system?node-id=0-1&t=t3BEVkRTuzIL6D8O-1
 
-
 ## Next steps / ideas
 - Add admin UI to manage users.
-- Move to a proper DB (SQLite / Postgres).
+- Use a proper DB (SQLite / Postgres).
 - Use bcrypt/argon2 for password hashing.
 - Add unit tests and input validation.
 
