@@ -53,6 +53,9 @@ npm run dev
 ##  Figma link 
 https://www.figma.com/design/jGFiyQJq8gzUTUWDn02br1/saving-management-system?node-id=0-1&t=t3BEVkRTuzIL6D8O-1
 
+##  Deployed links
+Frontend : https://save-money-app.netlify.app/
+Backend : https://saving-management-system.onrender.com
 ## Next steps / ideas
 - Add admin UI to manage users.
 - Use a proper DB (SQLite / Postgres).
