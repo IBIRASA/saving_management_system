@@ -1,0 +1,43 @@
+{
+  "users": [
+    {
+      "id": "a492799a-16cb-4da3-b4b9-6bd351b3c0df",
+      "email": "you@example.com",
+      "passwordHash": "0ab43b025f321c9bee27668d90e8fec66297b62ef9e14be37145a80f7aba95cdf3e26522748ee2fbb8633854c6f0b321f29f8ed947166f970314b96e6d0984a4",
+      "salt": "0ccb88d2b845ce8148e0b6cb8d51bd0f",
+      "devices": [
+        {
+          "id": "61017568-b421-499b-acc1-caa22774cd44",
+          "verified": true
+        }
+      ],
+      "balance": 1040,
+      "transactions": [
+        {
+          "id": "3d34f134-ea82-478d-b967-41154f0822fa",
+          "type": "deposit",
+          "amount": 1200,
+          "createdAt": "2025-10-31T14:11:22.926Z"
+        },
+        {
+          "id": "2be424aa-132c-4bc7-866c-f06d1cda8436",
+          "type": "withdraw",
+          "amount": 80,
+          "createdAt": "2025-10-31T14:11:36.377Z"
+        },
+        {
+          "id": "eb09c9fd-093c-4e4e-bcec-6dc0fbffa125",
+          "type": "withdraw",
+          "amount": 90,
+          "createdAt": "2025-10-31T14:23:57.233Z"
+        },
+        {
+          "id": "e894196a-4aad-41fb-93a6-2b6210a8f507",
+          "type": "deposit",
+          "amount": 10,
+          "createdAt": "2025-10-31T14:24:08.240Z"
+        }
+      ]
+    }
+  ]
+}
